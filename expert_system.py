@@ -17,7 +17,7 @@ rules = [
     Rule(conditions=lambda x: x["vibration"] < 4.8 and x["pressure"] < 3, fault=3, certainty=0.7, features=["vibration", "pressure"]),
 
     # kawitacja pompy
-    Rule(conditions=lambda x: x["vibration"] > 4.8 and x["pressure"] < 4.5, fault=4, certainty=0.95, features=["vibration", ""]),
+    Rule(conditions=lambda x: x["vibration"] > 4.8 and x["pressure"] < 4.5, fault=4, certainty=0.95, features=["vibration", "pressure"]),
 ]
 
 def get_matching_rules(row):
